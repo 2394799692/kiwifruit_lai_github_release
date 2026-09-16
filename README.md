@@ -2,12 +2,11 @@
 
 Public reference code and data-access information for the study accepted in **Computers and Electronics in Agriculture**:
 
-> **Dynamic ROI-constrained UAV multispectral estimation of single-plant LAI in trellis-trained kiwifruit**  
-> Wenjie Li, Hongen Liu, Linghuan Ouyang, Qian Chen, Tianqi Lv, Jiali Li, Xintao Lin, Chen Yao, Yongqiang Zheng, Jianping Qian
+Li, W., Liu, H., Ouyang, L., Chen, Q., Lv, T., Li, J., Lin, X., Yao, C., Zheng, Y., Qian, J., 2027. Dynamic ROI-constrained UAV multispectral estimation of single-plant LAI in trellis-trained kiwifruit. Computers and Electronics in Agriculture, 256, 112437. [https://doi.org/10.1016/j.compag.2026.112437](https://doi.org/10.1016/j.compag.2026.112437).
 
 ## What this repository provides
 
-This repository provides a **cleaned reference implementation of the key algorithmic workflow** used in the paper. It is intended to help readers understand, inspect, adapt, and compare the method rather than serve as a frozen archive of every project file generated during manuscript development.
+This repository provides a **cleaned reference implementation of the key algorithmic workflow** used in the paper. It is intended to help readers understand, inspect, adapt, and compare the method. 
 
 The public release includes:
 
