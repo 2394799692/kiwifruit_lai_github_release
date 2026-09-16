@@ -245,7 +245,8 @@ The default GBDT parameters in the mapping script match the optimal configuratio
 
 ## Citation
 
-If you use or adapt this code, please cite the associated paper. The final DOI can be added to this README and `CITATION.cff` after the article is formally assigned its publication metadata.
+If you use or adapt this code, please cite the associated paper. 
+Li W, Liu H, Ouyang L, et al. Dynamic ROI-constrained UAV multispectral estimation of single-plant LAI in trellis-trained kiwifruit[J]. Computers and Electronics in Agriculture, 2027, 256: 112437. [https://doi.org/10.1016/j.compag.2026.112437](https://doi.org/10.1016/j.compag.2026.112437).
 
 ## Contact
 
