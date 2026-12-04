@@ -90,10 +90,6 @@ More details are provided in [`data_access/UAV_DATA.md`](data_access/UAV_DATA.md
 
 The complete ground-measured LAI dataset and project-specific intermediate files are not bundled in this public repository. The CSV files in `examples/` are anonymized/illustrative templates intended to document input formats.
 
-For additional research data, methodological questions, or collaboration, please contact:
-
-**Dr. Wenjie Li**  
-**Email: 17395844880@163.com**
 
 ## Reproducibility scope
 
@@ -248,9 +244,3 @@ The default GBDT parameters in the mapping script match the optimal configuratio
 If you use or adapt this code, please cite the associated paper. 
 Li W, Liu H, Ouyang L, et al. Dynamic ROI-constrained UAV multispectral estimation of single-plant LAI in trellis-trained kiwifruit[J]. Computers and Electronics in Agriculture, 2027, 256: 112437. [https://doi.org/10.1016/j.compag.2026.112437](https://doi.org/10.1016/j.compag.2026.112437).
 
-## Contact
-
-For data requests, technical questions, or collaboration:
-
-**Dr. Wenjie Li**  
-**17395844880@163.com**
