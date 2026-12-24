@@ -79,15 +79,6 @@ Official CNIPA notices documenting the above status are included in the [`patent
 
 ## Data availability
 
-### UAV multispectral imagery
-
-The UAV orthomosaics are approximately **6 GB** and are not stored directly in the GitHub repository.
-
-**Quark Cloud:** https://pan.quark.cn/s/da72cf8f8f82
-
-The archive is named `UAV-data.zip` and contains the May, August, and September orchard imagery. Each monthly folder includes the four Mavic 3 Multispectral bands used in the study: **Green, Red, RedEdge, and NIR**.
-
-More details are provided in [`data_access/UAV_DATA.md`](data_access/UAV_DATA.md).
 
 ### Ground LAI measurements and additional data
 
